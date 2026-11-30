@@ -1,0 +1,35 @@
+{
+  "source": "CAMS global vía API Aire Puno / Open-Meteo",
+  "is_measurement": false,
+  "scope": "Reproducción experimental de la curva CAMS; sin validación local",
+  "algorithm": "StandardScaler + Ridge",
+  "alpha": 0.1,
+  "train_n": 744,
+  "validation_n": 248,
+  "test": {
+    "n": 33,
+    "mae": 0.4224642957739641,
+    "rmse": 0.6281563706176229,
+    "r2": 0.8300446608959252
+  },
+  "baseline": {
+    "n": 33,
+    "mae": 0.5090909090909091,
+    "rmse": 0.7336087637029823,
+    "r2": 0.7681920658149746
+  },
+  "incumbent_on_same_test": {
+    "n": 33,
+    "mae": 0.4283623016197845,
+    "rmse": 0.6342215314001296,
+    "r2": 0.826746810299066
+  },
+  "train_end": "2026-11-20T23:00:00-05:00",
+  "validation_end": "2026-12-01T07:00:00-05:00",
+  "test_start": "2026-12-01T08:00:00-05:00",
+  "test_end": "2026-12-02T16:00:00-05:00",
+  "fitted_at": "2026-11-30T22:54:45.388944+00:00",
+  "small_sample": false,
+  "note": "Modelo experimental de Puno entrenado para reproducir estimaciones de CAMS. No utiliza mediciones locales ni demuestra precisión frente al aire real. No activa alertas de salud ni notificaciones de estaciones reales.",
+  "training_origin": "Curvas de pronóstico publicadas por la API; no observaciones. El arranque puede incluir horas futuras ya estimadas por CAMS."
+}

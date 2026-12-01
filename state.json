@@ -1,9 +1,9 @@
 {
   "action": "ingest",
   "status": "completed",
-  "completed_at": "2026-12-01T02:24:03.173802+00:00",
+  "completed_at": "2026-12-01T21:21:45.686604+00:00",
   "result": {
-    "fetched_at_utc": "2026-12-01T02:23:48.260836+00:00",
+    "fetched_at_utc": "2026-12-01T21:21:21.042030+00:00",
     "location_id": 2415,
     "sensor_id": 4672,
     "accepted_unique_hours": 0,
@@ -18,7 +18,7 @@
     "forecast_status": "No fresh consecutive input window",
     "station_results": {
       "2402": {
-        "fetched_at_utc": "2026-12-01T02:23:49.055349+00:00",
+        "fetched_at_utc": "2026-12-01T21:21:21.772286+00:00",
         "location_id": 2402,
         "sensor_id": 4492,
         "accepted_unique_hours": 0,
@@ -31,7 +31,7 @@
         "forecast_issued": false
       },
       "2351": {
-        "fetched_at_utc": "2026-12-01T02:23:49.516935+00:00",
+        "fetched_at_utc": "2026-12-01T21:21:22.152122+00:00",
         "location_id": 2351,
         "sensor_id": 4319,
         "accepted_unique_hours": 0,
@@ -46,8 +46,8 @@
     },
     "puno": {
       "ingestion": {
-        "accepted_new_targets": 4,
-        "total_targets": 1032,
+        "accepted_new_targets": 19,
+        "total_targets": 1051,
         "is_measurement": false
       }
     }

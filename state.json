@@ -1,19 +1,30 @@
 {
-  "action": "monitor",
+  "action": "retrain",
   "status": "completed",
-  "completed_at": "2026-12-07T22:04:42.035647+00:00",
+  "completed_at": "2026-12-07T23:18:59.511667+00:00",
   "result": {
     "status": "skipped",
-    "reason": "No active/previous release pair is available.",
+    "active_unchanged": "20261020T035022-f10a116b8b",
+    "reason": "Fewer than 168 complete examples after the last reserved evaluation period.",
+    "new_examples": 67,
     "station_results": {
       "2402": {
         "status": "skipped",
-        "reason": "No active/previous release pair is available."
+        "active_unchanged": "20261020T175133-0d97c6d742",
+        "reason": "Fewer than 168 complete examples after the last reserved evaluation period.",
+        "new_examples": 57
       },
       "2351": {
         "status": "skipped",
-        "reason": "No active/previous release pair is available."
+        "active_unchanged": "20261020T175133-1ec3d839ce",
+        "reason": "Fewer than 168 complete examples after the last reserved evaluation period.",
+        "new_examples": 62
       }
+    },
+    "puno": {
+      "status": "failed",
+      "error_type": "HTTPError",
+      "active_preserved": true
     }
   },
   "code_commit": "fc9be6e1e039709d915397c2aa5013f202be624f",

@@ -1,9 +1,9 @@
 {
   "action": "ingest",
   "status": "completed",
-  "completed_at": "2026-12-10T05:45:43.059640+00:00",
+  "completed_at": "2026-12-10T22:58:20.388134+00:00",
   "result": {
-    "fetched_at_utc": "2026-12-10T05:45:28.420900+00:00",
+    "fetched_at_utc": "2026-12-10T22:58:00.912277+00:00",
     "location_id": 2415,
     "sensor_id": 4672,
     "accepted_unique_hours": 0,
@@ -18,7 +18,7 @@
     "forecast_status": "No fresh consecutive input window",
     "station_results": {
       "2402": {
-        "fetched_at_utc": "2026-12-10T05:45:29.065381+00:00",
+        "fetched_at_utc": "2026-12-10T22:58:01.510265+00:00",
         "location_id": 2402,
         "sensor_id": 4492,
         "accepted_unique_hours": 0,
@@ -31,7 +31,7 @@
         "forecast_issued": false
       },
       "2351": {
-        "fetched_at_utc": "2026-12-10T05:45:29.663510+00:00",
+        "fetched_at_utc": "2026-12-10T22:58:01.775852+00:00",
         "location_id": 2351,
         "sensor_id": 4319,
         "accepted_unique_hours": 0,
@@ -45,11 +45,9 @@
       }
     },
     "puno": {
-      "ingestion": {
-        "accepted_new_targets": 15,
-        "total_targets": 1251,
-        "is_measurement": false
-      }
+      "status": "failed",
+      "error_type": "HTTPError",
+      "active_preserved": true
     }
   },
   "code_commit": "fc9be6e1e039709d915397c2aa5013f202be624f",

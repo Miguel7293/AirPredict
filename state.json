@@ -1,49 +1,54 @@
 {
-  "action": "retrain",
+  "action": "ingest",
   "status": "completed",
-  "completed_at": "2026-12-15T07:04:51.778613+00:00",
+  "completed_at": "2026-12-15T14:02:38.506234+00:00",
   "result": {
-    "status": "skipped",
-    "active_unchanged": "20261020T035022-f10a116b8b",
-    "reason": "Fewer than 168 complete examples after the last reserved evaluation period.",
-    "new_examples": 67,
+    "fetched_at_utc": "2026-12-15T14:02:24.809941+00:00",
+    "location_id": 2415,
+    "sensor_id": 4672,
+    "accepted_unique_hours": 0,
+    "rejected": {
+      "conflicting_timestamps": 0
+    },
+    "inserted": 0,
+    "updated": 0,
+    "unchanged": 0,
+    "mode": "authenticated_openaq",
+    "live_api_configured": true,
+    "forecast_status": "No fresh consecutive input window",
     "station_results": {
       "2402": {
-        "status": "skipped",
-        "active_unchanged": "20261020T175133-0d97c6d742",
-        "reason": "Fewer than 168 complete examples after the last reserved evaluation period.",
-        "new_examples": 57
+        "fetched_at_utc": "2026-12-15T14:02:25.747093+00:00",
+        "location_id": 2402,
+        "sensor_id": 4492,
+        "accepted_unique_hours": 0,
+        "rejected": {
+          "conflicting_timestamps": 0
+        },
+        "inserted": 0,
+        "updated": 0,
+        "unchanged": 0,
+        "forecast_issued": false
       },
       "2351": {
-        "status": "skipped",
-        "active_unchanged": "20261020T175133-1ec3d839ce",
-        "reason": "Fewer than 168 complete examples after the last reserved evaluation period.",
-        "new_examples": 62
+        "fetched_at_utc": "2026-12-15T14:02:26.063670+00:00",
+        "location_id": 2351,
+        "sensor_id": 4319,
+        "accepted_unique_hours": 0,
+        "rejected": {
+          "conflicting_timestamps": 0
+        },
+        "inserted": 0,
+        "updated": 0,
+        "unchanged": 0,
+        "forecast_issued": false
       }
     },
     "puno": {
       "ingestion": {
-        "accepted_new_targets": 14,
-        "total_targets": 1373,
+        "accepted_new_targets": 7,
+        "total_targets": 1380,
         "is_measurement": false
-      },
-      "training": {
-        "status": "promoted",
-        "candidate": "bab202d9d6801233",
-        "active": "bab202d9d6801233",
-        "test": {
-          "n": 69,
-          "mae": 0.20847964643718395,
-          "rmse": 0.25965362219546867,
-          "r2": 0.9270066863851477
-        },
-        "baseline": {
-          "n": 69,
-          "mae": 0.22753623188405797,
-          "rmse": 0.30526776082171114,
-          "r2": 0.8991081255628224
-        },
-        "initial_demo": false
       }
     }
   },

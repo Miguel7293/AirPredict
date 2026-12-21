@@ -1,56 +1,12 @@
 {
-  "action": "ingest",
+  "action": "backup",
   "status": "completed",
-  "completed_at": "2026-12-21T09:10:49.295308+00:00",
+  "completed_at": "2026-12-21T17:02:25.027121+00:00",
   "result": {
-    "fetched_at_utc": "2026-12-21T09:10:30.141128+00:00",
-    "location_id": 2415,
-    "sensor_id": 4672,
-    "accepted_unique_hours": 0,
-    "rejected": {
-      "conflicting_timestamps": 0
-    },
-    "inserted": 0,
-    "updated": 0,
-    "unchanged": 0,
-    "mode": "authenticated_openaq",
-    "live_api_configured": true,
-    "forecast_status": "No fresh consecutive input window",
-    "station_results": {
-      "2402": {
-        "fetched_at_utc": "2026-12-21T09:10:30.657970+00:00",
-        "location_id": 2402,
-        "sensor_id": 4492,
-        "accepted_unique_hours": 0,
-        "rejected": {
-          "conflicting_timestamps": 0
-        },
-        "inserted": 0,
-        "updated": 0,
-        "unchanged": 0,
-        "forecast_issued": false
-      },
-      "2351": {
-        "fetched_at_utc": "2026-12-21T09:10:30.952913+00:00",
-        "location_id": 2351,
-        "sensor_id": 4319,
-        "accepted_unique_hours": 0,
-        "rejected": {
-          "conflicting_timestamps": 0
-        },
-        "inserted": 0,
-        "updated": 0,
-        "unchanged": 0,
-        "forecast_issued": false
-      }
-    },
-    "puno": {
-      "ingestion": {
-        "accepted_new_targets": 7,
-        "total_targets": 1519,
-        "is_measurement": false
-      }
-    }
+    "backup_id": "2026-12-21T17-02-24.864043+00-00-6c6cfe",
+    "files": 64,
+    "archive": "2026-12-21T17-02-24.864043+00-00-6c6cfe.zip",
+    "sha256": "59e79ec52c10e0e87830e5bfda3c6249a1d92df0555a546c0e07ead11e0e748f"
   },
   "code_commit": "fc9be6e1e039709d915397c2aa5013f202be624f",
   "registry": {

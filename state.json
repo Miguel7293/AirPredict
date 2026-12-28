@@ -1,18 +1,49 @@
 {
-  "action": "monitor",
+  "action": "retrain",
   "status": "completed",
-  "completed_at": "2026-12-28T19:21:52.852864+00:00",
+  "completed_at": "2026-12-28T20:20:27.876494+00:00",
   "result": {
     "status": "skipped",
-    "reason": "No active/previous release pair is available.",
+    "active_unchanged": "20261020T035022-f10a116b8b",
+    "reason": "Fewer than 168 complete examples after the last reserved evaluation period.",
+    "new_examples": 67,
     "station_results": {
       "2402": {
         "status": "skipped",
-        "reason": "No active/previous release pair is available."
+        "active_unchanged": "20261020T175133-0d97c6d742",
+        "reason": "Fewer than 168 complete examples after the last reserved evaluation period.",
+        "new_examples": 57
       },
       "2351": {
         "status": "skipped",
-        "reason": "No active/previous release pair is available."
+        "active_unchanged": "20261020T175133-1ec3d839ce",
+        "reason": "Fewer than 168 complete examples after the last reserved evaluation period.",
+        "new_examples": 62
+      }
+    },
+    "puno": {
+      "ingestion": {
+        "accepted_new_targets": 9,
+        "total_targets": 1698,
+        "is_measurement": false
+      },
+      "training": {
+        "status": "rejected",
+        "candidate": "0aefa1a171e43958",
+        "active": "bab202d9d6801233",
+        "test": {
+          "n": 65,
+          "mae": 0.2624511014618816,
+          "rmse": 0.35821814647837946,
+          "r2": 0.8359120906615646
+        },
+        "baseline": {
+          "n": 65,
+          "mae": 0.2446153846153846,
+          "rmse": 0.3601281823077829,
+          "r2": 0.8341575767847846
+        },
+        "initial_demo": false
       }
     }
   },

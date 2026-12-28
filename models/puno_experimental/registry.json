@@ -115,13 +115,44 @@
       },
       "initial_demo": false,
       "at": "2026-12-15T07:04:51.776664+00:00"
+    },
+    {
+      "status": "rejected",
+      "candidate": "0aefa1a171e43958",
+      "active": "bab202d9d6801233",
+      "test": {
+        "n": 65,
+        "mae": 0.2624511014618816,
+        "rmse": 0.35821814647837946,
+        "r2": 0.8359120906615646
+      },
+      "baseline": {
+        "n": 65,
+        "mae": 0.2446153846153846,
+        "rmse": 0.3601281823077829,
+        "r2": 0.8341575767847846
+      },
+      "initial_demo": false,
+      "at": "2026-12-28T20:20:27.874029+00:00"
     }
   ],
-  "evaluated_through": "2026-12-17T01:00:00-05:00",
+  "evaluated_through": "2026-12-30T14:00:00-05:00",
   "last_attempt": {
-    "status": "skipped",
-    "new_targets": 156,
-    "minimum_new_targets": 168,
-    "reason": "Se conserva el modelo activo hasta reunir 168 horas objetivo nuevas."
+    "status": "rejected",
+    "candidate": "0aefa1a171e43958",
+    "active": "bab202d9d6801233",
+    "test": {
+      "n": 65,
+      "mae": 0.2624511014618816,
+      "rmse": 0.35821814647837946,
+      "r2": 0.8359120906615646
+    },
+    "baseline": {
+      "n": 65,
+      "mae": 0.2446153846153846,
+      "rmse": 0.3601281823077829,
+      "r2": 0.8341575767847846
+    },
+    "initial_demo": false
   }
 }

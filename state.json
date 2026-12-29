@@ -1,54 +1,12 @@
 {
-  "action": "ingest",
+  "action": "backup",
   "status": "completed",
-  "completed_at": "2026-12-29T13:38:17.974732+00:00",
+  "completed_at": "2026-12-29T15:54:40.229569+00:00",
   "result": {
-    "fetched_at_utc": "2026-12-29T13:38:16.085033+00:00",
-    "location_id": 2415,
-    "sensor_id": 4672,
-    "accepted_unique_hours": 0,
-    "rejected": {
-      "conflicting_timestamps": 0
-    },
-    "inserted": 0,
-    "updated": 0,
-    "unchanged": 0,
-    "mode": "authenticated_openaq",
-    "live_api_configured": true,
-    "forecast_status": "No fresh consecutive input window",
-    "station_results": {
-      "2402": {
-        "fetched_at_utc": "2026-12-29T13:38:16.749037+00:00",
-        "location_id": 2402,
-        "sensor_id": 4492,
-        "accepted_unique_hours": 0,
-        "rejected": {
-          "conflicting_timestamps": 0
-        },
-        "inserted": 0,
-        "updated": 0,
-        "unchanged": 0,
-        "forecast_issued": false
-      },
-      "2351": {
-        "fetched_at_utc": "2026-12-29T13:38:17.132245+00:00",
-        "location_id": 2351,
-        "sensor_id": 4319,
-        "accepted_unique_hours": 0,
-        "rejected": {
-          "conflicting_timestamps": 0
-        },
-        "inserted": 0,
-        "updated": 0,
-        "unchanged": 0,
-        "forecast_issued": false
-      }
-    },
-    "puno": {
-      "status": "failed",
-      "error_type": "HTTPError",
-      "active_preserved": true
-    }
+    "backup_id": "2026-12-29T15-54-40.079518+00-00-d1472f",
+    "files": 66,
+    "archive": "2026-12-29T15-54-40.079518+00-00-d1472f.zip",
+    "sha256": "030f57ebcddd724fa9526804af9178f97eb8db8302a89008c45c8b197e16ec9b"
   },
   "code_commit": "fc9be6e1e039709d915397c2aa5013f202be624f",
   "registry": {

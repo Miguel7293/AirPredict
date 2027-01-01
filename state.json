@@ -1,12 +1,20 @@
 {
-  "action": "backup",
+  "action": "monitor",
   "status": "completed",
-  "completed_at": "2027-01-01T15:57:51.250257+00:00",
+  "completed_at": "2027-01-01T16:53:02.289339+00:00",
   "result": {
-    "backup_id": "2027-01-01T15-57-51.132145+00-00-3fbc63",
-    "files": 66,
-    "archive": "2027-01-01T15-57-51.132145+00-00-3fbc63.zip",
-    "sha256": "01e883df5f81dd2e829522a40b379aa3d0f788362de13e2e4b335b27f4f8dcec"
+    "status": "skipped",
+    "reason": "No active/previous release pair is available.",
+    "station_results": {
+      "2402": {
+        "status": "skipped",
+        "reason": "No active/previous release pair is available."
+      },
+      "2351": {
+        "status": "skipped",
+        "reason": "No active/previous release pair is available."
+      }
+    }
   },
   "code_commit": "fc9be6e1e039709d915397c2aa5013f202be624f",
   "registry": {
